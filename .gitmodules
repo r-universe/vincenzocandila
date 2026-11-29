@@ -8,3 +8,6 @@
 [submodule "rumidas"]
 	path = rumidas
 	url = https://github.com/cran/rumidas
+[submodule "welo"]
+	path = welo
+	url = https://github.com/cran/welo
